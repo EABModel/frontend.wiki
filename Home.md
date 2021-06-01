@@ -6,7 +6,7 @@
 
 ![](https://github.com/EABModel/frontend/blob/signUpInstructions/images/inst1_2.png)
 
-2. Luego, en la barra naranja hacer login como compañía con el mismo mail.
+2. Luego, en la barra naranja hacer login como compañía con el mismo mail (por defecto se crea un usuario administrador).
 
 ![](https://github.com/EABModel/frontend/blob/signUpInstructions/images/inst2_1.png)
 
